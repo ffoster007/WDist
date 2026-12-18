@@ -1,11 +1,12 @@
-import { ActivityBar } from "./components/activitybar/page";
+import { HashRouter } from "react-router";
+import { AppRoutes } from "./AppRoutes";
 import "./styles/App.css";
 
 function App() {
   return (
-    <main className="container">
-        <ActivityBar activeTab="files" onSelect={(tab) => console.log(`Selected tab: ${tab}`)} />
-    </main>
+    <HashRouter>
+      <AppRoutes />
+    </HashRouter>
   );
 }
 
