@@ -1,0 +1,17 @@
+{
+  "name": "WDist",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter app tauri dev",
+    "build": "pnpm --filter app tauri build",
+    "preview": "pnpm --filter app preview",
+    "tauri": "pnpm --filter app tauri"
+  },
+  "dependencies": {
+    "@blueprintjs/core": "^6.25.1",
+    "@blueprintjs/icons": "^6.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

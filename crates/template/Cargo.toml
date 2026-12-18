@@ -1,0 +1,22 @@
+
+[package]
+name = "codeql-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Error Handling
+thiserror = "2"
+
+# HTTP Networking
+reqwest = { version = "0.13.5", features = ["blocking", "rustls"] }
+
+# Archive Processing
+zip = "9.9"
+
+# System Directories
+dirs = "6"
